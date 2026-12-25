@@ -41,7 +41,70 @@ a{
     border-radius: var(--radius);
     background: var(--color-surface);
 }
-
+.site-header{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--space-s);
+    padding: var(--space-m) var(--space-l);
+    background: var(--color-primary);
+    color: #ffffff;
+}
+.logo{
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+}
+.site-nav a{
+    margin-left: var(--space-m);
+    color: #ffffff;
+    text-decoration: none;
+}
+.profile-card{
+    text-align: center;
+}
+.profile-card img{
+    border-radius: 50%;
+}
+.profile-card h1{
+    margin: var(--space-s)0 0;
+    color: var(--color-primary);
+}
+.role{
+    margin: 0 0 var(--space-m);
+    color: var(--color-muted);
+}
+.button{
+    display: inline-block;
+    padding: var(--space-s) var(--space-l);
+    border-radius: var(--radius);
+    background: var(--color-primary);
+    color: #ffffff;
+    text-decoration: none;
+}
+.skills h2{
+    margin-top: 0;
+}
+.tag-list{
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-s);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.tag-list li{
+    padding: 4px var(--space-m);
+    border-radius: 999px;
+    background: var(--color-accent);
+    color: var(--color-text);
+}
+.site-footer{
+    padding: var(--space-m);
+    text-align: center;
+    color: var(--color-muted);
+}
 body{
     background-color:#FF9999;
     font-family: Tahoma, sans-serif;
