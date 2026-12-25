@@ -12,11 +12,13 @@
     --space-l: 24px;
     --radius: 12px;
 }
+/*
 *,
 *::before,
 *::after{
     box-sizing: border-box;
 }
+    */
 body{
     margin: 0;
     font-family: var(--font-main);
@@ -135,4 +137,8 @@ img{
 img:hover{
     border-color: #FFFF99;
     transform: scale(1.1);
+}
+.bio a{
+    color: var(--color-primary);
+    font-weight: 700;
 }
