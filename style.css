@@ -12,6 +12,36 @@
     --space-l: 24px;
     --radius: 12px;
 }
+*,
+*::before,
+*::after{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    font-family: var(--font-main);
+    font-size: 18px;
+    line-height: 1.6;
+    color: var(--color-text);
+    background: var(--color-bg);
+}
+a{
+    color: var(--color-primary);
+}
+.container{
+    max-width: 960px;
+    margin: 0 auto;
+    padding: var(--space-l) var(--space-m);
+}
+.card{
+    max-width: 480px;
+    margin: 0 auto var(--space-l);
+    padding: var(--space-l);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    background: var(--color-surface);
+}
+
 body{
     background-color:#FF9999;
     font-family: Tahoma, sans-serif;
