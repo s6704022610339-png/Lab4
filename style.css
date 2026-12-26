@@ -142,3 +142,9 @@ img:hover{
     color: var(--color-primary);
     font-weight: 700;
 }
+.site-footer a[href^="mailto:"]::before{content: "✉️";}
+.site-footer a[href$=".pdf"]::after{content: "(PDF)";}
+.tag-list li:nth-child(odd){background: var(--color-primary);color: #ffffff;}
+.site-nav a:hover,.site-nav a:focus{text-decoration: underline;}
+h2 + .tag-list{margin-top: 0;}
+.card p::first-line{font-weight: 700;}
